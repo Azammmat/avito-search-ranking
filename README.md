@@ -13,7 +13,7 @@
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
+pip install -e .
 ```
 
 **2. Запустите обучение и получите прогноз.** Если архив лежит в другой папке, измените путь в `$archive`.
